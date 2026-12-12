@@ -204,7 +204,7 @@
 <!-- Borda inferior-->
 <div align="center">
   <picture>
-    <source media="(min-width: 1300px)" srcset="./img/borda-base.svg">
-    <img src="./img/borda-base-linha.svg" width="100%" align="top" alt="">
+    <source media="(min-width: 1300px)" srcset="./img/borda-base-corredor.svg">
+    <img src="./img/borda-base-linha-corredor.svg" width="100%" align="top" alt="">
   </picture>
 </div>
